@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <title>Parceiro Loja do Cruzeiro</title>
+  <meta name="description"
+    content="O Programa Parceiro Loja do Cruzeiro é uma oportunidade de você ganhar dinheiro com seu site anunciando ou canal de comunicação anunciando produtos da Loja do Cruzeiro." />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+  <link rel="stylesheet" href="./estilo_cruzeiro.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+    rel="stylesheet">
+
+</head>
+
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+
+    <!-- Barra principal: logo + busca + ações -->
+    <div class="header-main">
+      <div class="header-container">
+        <a href="#" class="header-logo">
+          <img src="./assets/logo.png" alt="Loja do Cruzeiro" />
+        </a>
+
+        <div class="header-search">
+          <input type="text" placeholder="O que você está procurando?" aria-label="Busca" />
+          <button aria-label="Buscar">
+            <svg viewBox="0 0 18 18" width="16" height="16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M6.5 0C10.09 0 13 2.91 13 6.5C13 8.11 12.41 9.59 11.43 10.73L11.71 11H12.5L17.49 16L16 17.49L11 12.5V11.71L10.73 11.43C9.59 12.41 8.11 13 6.5 13C2.91 13 0 10.09 0 6.5C0 2.91 2.91 0 6.5 0ZM6.5 2C4.01 2 2 4.01 2 6.5C2 8.99 4.01 11 6.5 11C8.99 11 11 8.99 11 6.5C11 4.01 8.99 2 6.5 2Z"
+                fill="#FFF" />
+            </svg>
+          </button>
+        </div>
+
+        <nav class="header-actions">
+          <a href="#" class="header-action">
+            <svg viewBox="0 0 20 20" width="18" height="18" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M13.75 2.35C16.32 2.35 18.33 4.37 18.33 6.94C18.33 10.09 15.5 12.65 11.21 16.55L10 17.65L8.79 16.55C4.5 12.65 1.67 10.09 1.67 6.94C1.67 4.37 3.68 2.35 6.25 2.35C7.7 2.35 9.09 3.03 10 4.1C10.91 3.03 12.3 2.35 13.75 2.35Z"
+                stroke="#FFF" stroke-width="1.4" fill="none" />
+            </svg>
+            <span>Lista de Desejos</span>
+          </a>
+          <a href="#" class="header-action">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M12 13C14.67 13 20 14.34 20 17V20H4V17C4 14.34 9.33 13 12 13ZM12 4C14.21 4 16 5.79 16 8C16 10.21 14.21 12 12 12C9.79 12 8 10.21 8 8C8 5.79 9.79 4 12 4Z"
+                stroke="#FFF" stroke-width="1.4" fill="none" />
+            </svg>
+            <span>Entrar</span>
+          </a>
+          <a href="#" class="header-action header-action--underline">Atendimento</a>
+        </nav>
+      </div>
+    </div>
+
+    <!-- Barra de navegação: CEP + menu + carrinho -->
+    <div class="header-nav">
+      <div class="header-container">
+        <div class="header-cep">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22C12 22 19 14.25 19 9C19 5.13 15.87 2 12 2ZM12 11.5C10.62 11.5 9.5 10.38 9.5 9C9.5 7.62 10.62 6.5 12 6.5C13.38 6.5 14.5 7.62 14.5 9C14.5 10.38 13.38 11.5 12 11.5Z"
+              fill="#FFF" />
+          </svg>
+          <span>Enviar para:<br /><strong>11925-000, Ilha Comprida</strong></span>
+        </div>
+        <nav class="header-menu">
+          <a href="#">COMPRAR POR JOGADOR</a>
+          <a href="#">COLEÇÃO OFICIAL</a>
+          <a href="#">TORCEDOR</a>
+          <a href="#">CASUAL</a>
+          <a href="#">ADIDAS</a>
+          <a href="#">NOVIDADES</a>
+          <a href="#">OUTLET</a>
+          <a href="#">SÓCIO 5 ESTRELAS</a>
+          <a href="#">CUPONS</a>
+        </nav>
+        <a href="#" class="header-cart">
+          CARRINHO
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M18.3 11.97C17.96 12.59 17.3 13 16.55 13H9.1L8 15H20V17H8C6.48 17 5.52 15.37 6.25 14.03L7.6 11.59L4 4H2V2H5.27L6.21 4H21.01C21.77 4 22.25 4.82 21.88 5.48L18.3 11.97ZM8 18C6.9 18 6.01 18.9 6.01 20C6.01 21.1 6.9 22 8 22C9.1 22 10 21.1 10 20C10 18.9 9.1 18 8 18ZM16.01 20C16.01 18.9 16.9 18 18 18C19.1 18 20 18.9 20 20C20 21.1 19.1 22 18 22C16.9 22 16.01 21.1 16.01 20Z"
+              fill="#FFF" />
+          </svg>
+          <span>(0)</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Barra promocional Sócio 5 Estrelas -->
+    <div class="promo-bar">
+      <p><strong>Sócio 5 Estrelas</strong> tem até <strong>+ 15% off</strong> para aproveitar</p>
+      <a href="#" class="promo-bar__btn">SEJA SÓCIO</a>
+    </div>
+
+  </header>
+
+  <!-- ============ CONTEÚDO DA LP ============ -->
+  <main id="landPrincipal">
+    <section class="container-dois">
+
+      <!-- Cabeçalho / Hero -->
+      <section class="cabecalho">
+        <div class="container">
+          <div class="box--cabecalho">
+            <div class="box--dir">
+              <img src="./assets/bg.png" alt="Torcedores com a camisa do Cruzeiro" />
+            </div>
+            <div class="box--esq">
+              <h1>Parceiro<br />Loja do Cruzeiro</h1>
+              <div class="desconto">
+                <h2>Ganhe <strong>até 5% de comissão!</strong></h2>
+              </div>
+              <p>O Programa <span>Parceiro Loja do Cruzeiro</span>
+                é uma oportunidade de você ganhar dinheiro anunciando e
+                vendendo os produtos da Loja do Cruzeiro! Seja através de seu próprio site ou compartilhando
+                os links de produtos e campanhas da Loja do Cruzeiro através
+                das suas redes de contato
+              </p>
+              <p>
+                A cada venda realizada por meio do seu link, você ganha comissão
+                de acordo com a categoria de afiliado que você ou sua empresa
+                se encaixa
+              </p>
+              <br />
+              <a class="bt-inscreva"
+                href="https://netshoes.rmaffiliate.com/login?utm_source=me-s_pgit__&utm_medium=post&utm_campaign=me-s_pgit_pagina_cadastro_publishers">Inscreva-se
+                ></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Parceiro para CPF -->
+      <section class="box--entender">
+        <div class="container">
+          <div class="box--entender__header">
+            <div class="col--esq">
+              <h3>Parceiro</h3>
+              <div class="logo-cruzeiro">Loja do Cruzeiro</div><span>para cpf</span>
+            </div>
+            <div>
+              <p>
+                A <strong>Loja do Cruzeiro</strong> te ajuda a ganhar uma renda extra. Você,
+                influenciador ou profissional do esporte agora pode ser um
+                afiliado Loja do Cruzeiro e garantir uma verba adicional no fim do
+                mês!
+              </p>
+            </div>
+          </div>
+          <div class="box--entender__center">
+            <p>
+              Você acessa o portal e compartilha o link dos produtos e
+              campanhas com seus amigos, em suas redes sociais ou até mesmo em
+              aplicativos de mensagem. Se seu cliente clicar em seu link e
+              efetuar a compra através dele, você terá uma comissão sobre
+              aquela venda.
+            </p>
+          </div>
+          <div class="box--entender__bottom">
+            <div class="box--funcionamento">
+              <h4>veja como é fácil:</h4>
+              <div class="box--funcionamento__branco">
+                <div class="box--funcionamento__itens">
+                  <div>
+                    <div class="icon-item" style="-webkit-mask-image:url(./assets/item1.png); mask-image:url(./assets/item1.png)"></div>
+                    <p>Você se cadastra</p>
+                  </div>
+                  <div>
+                    <div class="icon-item" style="-webkit-mask-image:url(./assets/item2.png); mask-image:url(./assets/item2.png)"></div>
+                    <p>Procura uma oferta ou campanha</p>
+                  </div>
+                  <div>
+                    <div class="icon-item" style="-webkit-mask-image:url(./assets/item3.png); mask-image:url(./assets/item3.png)"></div>
+                    <p>Gera o link</p>
+                  </div>
+                  <div>
+                    <div class="icon-item" style="-webkit-mask-image:url(./assets/item4.png); mask-image:url(./assets/item4.png)"></div>
+                    <p>E começar a divulgar</p>
+                  </div>
+                </div>
+              </div>
+              <p>
+                A cada venda realizada por meio do seu site ou link, você
+                ganha comissão de acordo com a sua faixa de venda.
+              </p>
+              <a href="https://netshoes.rmaffiliate.com/login?utm_source=me-s_pgit__&utm_medium=post&utm_campaign=me-s_pgit_pagina_cadastro_publishers"
+                class="bt-3d">Inscreva-se ></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Parceiro para CNPJ -->
+      <section class="gray">
+        <section class="box--entender">
+          <div class="container">
+            <div class="box--entender__header">
+              <div class="col--esq">
+                <h3>Parceiro</h3>
+                <div class="logo-cruzeiro">Loja do Cruzeiro</div><span>para cnpj</span>
+              </div>
+              <div>
+                <p>
+                  O novo programa <strong>Parceiro Loja do Cruzeiro</strong> é uma
+                  forma que encontramos de nos aproximar ainda mais dos
+                  afiliados e proporcionar uma experiência de suporte,
+                  atendimento, relacionamento e acompanhamento de vendas mais
+                  personalizada.
+                </p>
+              </div>
+            </div>
+            <div class="box--entender__center">
+              <p>
+                Ao se tornar um parceiro afiliado você agrega valor ao seu
+                site e oferece aos seus leitores um conteúdo relevante e com
+                possibilidade de compra. Vamos proporcionar ao seu site mais
+                do que lucros.
+              </p>
+            </div>
+            <div class="box--entender__bottom">
+              <div class="box--funcionamento">
+                <h4>Quer saber como funciona?</h4>
+                <p><em>A maneira mais eficaz de ganhar dinheiro com seu site!</em></p>
+                <div class="box--funcionamento__branco">
+                  <div class="box--funcionamento__itens">
+                    <div>
+                      <div class="icon-item" style="-webkit-mask-image:url(./assets/item5.png); mask-image:url(./assets/item5.png)"></div>
+                      <p>O internauta visita o seu site</p>
+                    </div>
+                    <div>
+                      <div class="icon-item" style="-webkit-mask-image:url(./assets/item6.png); mask-image:url(./assets/item6.png)"></div>
+                      <p>Localiza as ofertas relacionadas ao seu conteúdo</p>
+                    </div>
+                    <div>
+                      <div class="icon-item" style="-webkit-mask-image:url(./assets/item7.png); mask-image:url(./assets/item7.png)"></div>
+                      <p>
+                        Acessa as ofertas da Loja do Cruzeiro por meio
+                        de anúncios e realiza
+                        uma compra
+                      </p>
+                    </div>
+                    <div>
+                      <div class="icon-item" style="-webkit-mask-image:url(./assets/item8.png); mask-image:url(./assets/item8.png)"></div>
+                      <p>Você é remunerado sobre a venda efetuada</p>
+                    </div>
+                  </div>
+                </div>
+                <a href="https://netshoes.rmaffiliate.com/login?utm_source=me-s_pgit__&utm_medium=post&utm_campaign=me-s_pgit_pagina_cadastro_publishers"
+                  class="bt-3d">Inscreva-se ></a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <!-- Pagamento -->
+      <section class="bg-navy">
+        <section class="box--entender">
+          <div class="container">
+            <div class="box--entender__header">
+              <div>
+                <h4>Pagamento</h4>
+                <p>
+                  Você, como afiliado, terá acesso à campanha e saberá
+                  exatamente quanto ganhará por cada venda.
+                  A plataforma identifica quando um visitante, por meio do seu site, chega à
+                  <strong>Loja do Cruzeiro</strong> e realiza uma compra.
+                  Assim, consegue validar a porcentagem em cima da venda e repassar o seu lucro. A plataforma também
+                  realiza todos os processos de pagamento e cobrança entre a <strong>Loja do Cruzeiro</strong> e o seu
+                  site,
+                  além de administrar toda a parte burocrática, operacional e contratual envolvida na campanha.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <!-- Rakuten -->
+      <section class="box--rakuten">
+        <div class="box--entender__footer">
+          <p>
+            Caso você não seja aprovado no programa <br>interno do <strong>Grupo
+              Loja do Cruzeiro,</strong>
+            entre em <br>contato com nossa rede parceira
+          </p>
+        </div>
+        <div class="logo--rakuten">
+          <img src="./assets/rakuten.png"
+            alt="Loja do Cruzeiro Rakuten" title="Loja do Cruzeiro Rakuten" />
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="faq">
+        <div class="perguntas-frequentes">
+          <div class="container-faq">
+            <h3>Dúvidas</h3>
+          </div>
+          <dl class="lista_definicao">
+
+            <!--Pergunta 1-->
+            <dt>
+              <a href="#">
+                <h2>O que preciso para ser um parceiro Loja do Cruzeiro?</h2>
+              </a>
+            </dt>
+            <dd>
+              <div class="container-faq">
+                <p>
+                  Para se associar à Loja do Cruzeiro como parceiro, é necessário ter mais de 18 anos e um meio de
+                  divulgação.
+                </p>
+              </div>
+            </dd>
+            <!--Pergunta 1-->
+
+            <!--Pergunta 2-->
+            <dt>
+              <a href="#">
+                <h2>Quais passos preciso seguir para o cadastro?</h2>
+              </a>
+            </dt>
+            <dd>
+              <div class="container-faq">
+                <p>
+                  Registre-se no link a seguir: <a href="https://netshoes.rmaffiliate.com/register"
+                    target="_blank">Clique aqui.</a></p>
+
+                <p>Aguarde a validação do seu registro via e-mail.</p>
+
+                <p>Após receber a validação, entre na plataforma utilizando o seguinte link: <a
+                    href="https://netshoes.rmaffiliate.com/login?utm_source=me-s_pgit__&utm_medium=post&utm_campaign=me-s_pgit_pagina_cadastro_publishers"
+                    target="_blank">Clique aqui</a>
+                </p>
+
+              </div>
+            </dd>
+            <!--Pergunta 2-->
+
+            <!--Pergunta 3-->
+            <dt>
+              <a href="#">
+                <h2>Me registrei na plataforma mas ainda não recebi o e-mail de confirmação. Com quem posso falar?</h2>
+              </a>
+            </dt>
+            <dd>
+              <div class="container-faq">
+                <p>
+                  Envie um e-mail para: <a href="mailto:brpubsupport@rakuten.com">brpubsupport@rakuten.com</a> ou <a
+                    href="mailto:rm-netshoes@mail.rakuten.com">rm-netshoes@mail.rakuten.com</a> solicitando liberação na
+                  campanha.
+                </p>
+
+              </div>
+            </dd>
+            <!--Pergunta 3-->
+
+            <!--Pergunta 4-->
+            <dt>
+              <a href="#">
+                <h2>É necessário um site para participar do programa Parceiro Loja do Cruzeiro?</h2>
+              </a>
+            </dt>
+            <dd>
+              <div class="container-faq">
+                <p>
+                  Não, você pode divulgar em suas redes sociais, Whatsapp, Telegram, Youtube.
+                </p>
+
+              </div>
+            </dd>
+            <!--Pergunta 4-->
+
+            <!--Pergunta 5-->
+            <dt>
+              <a href="#">
+                <h2>Qual será a comissão que irei receber?</h2>
+              </a>
+            </dt>
+            <dd>
+              <div class="container-faq">
+                <p>
+                  5% em cima das vendas FATURADAS.
+                </p>
+
+              </div>
+            </dd>
+            <!--Pergunta 5-->
+
+            <!--Pergunta 6-->
+            <dt>
+              <a href="#">
+                <h2>Preciso cadastrar meus dados bancários na plataforma?</h2>
+              </a>
+            </dt>
+            <dd>
+              <div class="container-faq">
+                <p>
+                  Não será necessário
+                </p>
+
+              </div>
+            </dd>
+            <!--Pergunta 6-->
+
+
+            <!--Pergunta 7-->
+            <dt>
+              <a href="#">
+                <h2>Como funciona o processo de pagamento para Pessoa Jurídica?</h2>
+              </a>
+            </dt>
+            <dd>
+              <div class="container-faq">
+                <p>
+                  O pagamento é feito mediante emissão de Nota Fiscal. Mais detalhes estão disponíveis no painel da
+                  plataforma.
+                </p>
+              </div>
+            </dd>
+            <!--Pergunta 7-->
+
+            <!--Pergunta 8-->
+            <dt>
+              <a href="#">
+                <h2>Como funciona o processo de pagamento para Pessoa Física?</h2>
+              </a>
+            </dt>
+            <dd>
+              <div class="container-faq">
+                <p>
+                  O pagamento para pessoa física ocorre através de recibo (RPA), conforme as regras da plataforma.
+                </p>
+              </div>
+            </dd>
+            <!--Pergunta 8-->
+
+            <!--Pergunta 9-->
+            <dt>
+              <a href="#">
+                <h2>Como funciona o fluxo de pagamento?</h2>
+              </a>
+            </dt>
+            <dd>
+              <div class="container-faq">
+                <p>
+                  O fluxo de pagamento é mensal. Você poderá solicitar o saque assim que atingir o valor mínimo.
+                </p>
+              </div>
+            </dd>
+            <!--Pergunta 9-->
+
+            <!--Pergunta 10-->
+            <dt>
+              <a href="#">
+                <h2>Com quem posso falar em caso de dúvidas?</h2>
+              </a>
+            </dt>
+            <dd>
+              <div class="container-faq">
+                <p>
+                  Entre em contato através do e-mail: <a href="mailto:suporte@rakuten.com">suporte@rakuten.com</a>.
+                </p>
+              </div>
+            </dd>
+            <!--Pergunta 10-->
+
+          </dl>
+        </div>
+      </section>
+
+
+    </section>
+    <div style="width: 100%; height: 10px; clear: both"></div>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+
+    <!-- Selos -->
+    <div class="footer-stamps">
+      <div class="footer-stamp">
+        <svg viewBox="0 0 40 42" width="34" height="36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="21" cy="24" r="15" stroke="#002a71" stroke-width="2.5" fill="none" />
+          <path d="M21 15V24L27 27" stroke="#002a71" stroke-width="2.5" stroke-linecap="round" />
+          <path d="M17 2H25M21 2V6" stroke="#002a71" stroke-width="2.5" stroke-linecap="round" />
+        </svg>
+        <div>
+          <p class="footer-stamp__title">Entrega Expressa</p>
+          <p class="footer-stamp__text">Em até 48h</p>
+        </div>
+      </div>
+      <div class="footer-stamp">
+        <svg viewBox="0 0 20 13" width="30" height="20" xmlns="http://www.w3.org/2000/svg">
+          <rect x="0.8" y="0.8" width="18.4" height="11.4" rx="1" stroke="#002a71" stroke-width="1.5" fill="none" />
+          <rect x="0.8" y="3.4" width="18.4" height="2.4" fill="#002a71" />
+        </svg>
+        <div>
+          <p class="footer-stamp__title">Até 10x sem juros</p>
+          <p class="footer-stamp__text">no cartão de crédito</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menus -->
+    <div class="footer-menus">
+      <div class="footer-menu">
+        <h3>Atendimento</h3>
+        <ul>
+          <li><a href="#">Entregas</a></li>
+          <li><a href="#">Pagamentos</a></li>
+          <li><a href="#">Trocas e devoluções</a></li>
+          <li><a href="#">Meus Pedidos</a></li>
+          <li><a href="#">Central de Atendimento</a></li>
+        </ul>
+      </div>
+      <div class="footer-menu">
+        <h3>Institucional</h3>
+        <ul>
+          <li><a href="#">Sobre a Loja Cruzeiro</a></li>
+          <li><a href="#">Política de Privacidade</a></li>
+          <li><a href="#">Regulamentos</a></li>
+        </ul>
+      </div>
+      <div class="footer-menu">
+        <h3>Compre pelo telefone</h3>
+        <ul>
+          <li>(11) 3028-5383</li>
+          <li>(11) 3070-6985</li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <a href="#" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="#FFF" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M12 2.16c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85 0 3.2-.01 3.58-.07 4.85-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.64.07-4.85.07-3.2 0-3.58-.01-4.85-.07-3.26-.15-4.77-1.7-4.92-4.92-.06-1.27-.07-1.64-.07-4.85 0-3.2.01-3.58.07-4.85C2.38 3.92 3.9 2.38 7.15 2.23 8.42 2.18 8.8 2.16 12 2.16ZM12 0C8.74 0 8.33.01 7.05.07 2.7.27.27 2.69.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.2 4.36 2.62 6.78 6.98 6.98C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c4.35-.2 6.78-2.62 6.98-6.98.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95C23.73 2.7 21.31.27 16.95.07 15.67.01 15.26 0 12 0Zm0 5.84A6.16 6.16 0 1 0 12 18.16 6.16 6.16 0 0 0 12 5.84Zm0 10.15a4 4 0 1 1 0-7.99 4 4 0 0 1 0 7.99Zm6.4-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88Z" />
+          </svg>
+        </a>
+        <a href="#" aria-label="Twitter">
+          <svg viewBox="0 0 16 14" width="18" height="16" fill="#FFF" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M16 2c-.6.3-1.2.4-1.9.5.7-.4 1.2-1 1.4-1.8-.6.4-1.3.6-2.1.8C12.8.9 11.9.5 11 .5 8.9.5 7.3 2.5 7.8 4.5 5.1 4.4 2.7 3.1 1 1.1.1 2.6.6 4.5 2 5.5c-.5 0-1-.2-1.5-.4C.5 6.6 1.6 8 3.1 8.4c-.5.1-1 .2-1.5.1.4 1.3 1.6 2.3 3.1 2.3-1.2.9-3 1.4-4.7 1.2 1.5.9 3.2 1.5 5 1.5 6.1 0 9.5-5.1 9.3-9.8.7-.4 1.3-1 1.7-1.7Z" />
+          </svg>
+        </a>
+        <a href="#" aria-label="Facebook">
+          <svg viewBox="0 0 33 62" width="12" height="20" fill="#FFF" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M21.35 34.53V61.88H9.71V34.53H0V23.5H9.71V14.87C9.71 5.28 15.53 0 24.26 0C28.63 0 33 .96 33 .96V10.55H28.15C23.29 10.55 21.84 13.43 21.84 16.31V23.5H32.51L30.57 34.53H21.35Z" />
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Bandeiras + parceiros -->
+    <div class="footer-brands">
+      <div class="footer-flags">
+        <img src="https://static.netshoes.com.br/vue-components/15.0.5/santosstore/images/944d037673ec5439a4ce526c718e2d00.png"
+          alt="" class="footer-flags__placeholder" style="display:none" />
+        <span class="flag flag--visa">VISA</span>
+        <span class="flag flag--master"></span>
+        <span class="flag flag--amex"></span>
+        <span class="flag flag--elo">elo</span>
+        <span class="flag flag--pix"></span>
+      </div>
+      <div class="footer-partner">
+        <span>Parceiro</span>
+        <img src="https://static.netshoes.com.br/vue-components/15.0.5/santosstore/images/944d037673ec5439a4ce526c718e2d00.png"
+          alt="ESM" />
+      </div>
+      <div class="footer-powered">
+        <span>Powered by</span>
+        <strong>Netshoes</strong>
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <div class="footer-copy">
+      <p>
+        Copyright © 2000 - 2026 loja.cruzeiro.com.br, TODOS OS DIREITOS RESERVADOS. As fotos aqui veiculadas, logotipo
+        e marca são de propriedade do site loja.cruzeiro.com.br. É vetada a sua reprodução, total ou parcial, sem a
+        expressa autorização da administradora do site. Loja Powered By Netshoes NS2.COM INTERNET S.A. - R MARIA
+        PRESTES MAIA nº 300 - 2º Andar CEP: 02047-901 - CARANDIRU - SAO PAULO - SP - CNPJ: 09.339.936/0001-16 - A
+        inclusão no carrinho não garante o preço e/ou a disponibilidade do produto. Caso os produtos apresentem
+        divergências de valores, o preço válido é o exibido na tela de pagamento. Vendas sujeitas a análise e
+        disponibilidade de estoque.
+      </p>
+    </div>
+
+  </footer>
+
+  <script src="https://static.netshoes.com.br/bnn/l_netshoes/2023-01-26/8496_jquery-listas.js"></script>
+  <script src="https://static.netshoes.com.br/bnn/l_netshoes/2023-01-26/5718_script-lista.js"></script>
+
+  <script src="https://static.netshoes.com.br/bnn/l_netshoes/2023-01-26/4716_jquery.min.js"></script>
+</body>
+
+</html>

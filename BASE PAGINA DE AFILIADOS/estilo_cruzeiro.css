@@ -1,0 +1,1133 @@
+/* ==========================================================
+   LOJA DO CRUZEIRO - Página de Afiliados
+   Desdobrado do PSD (base estrutural: página Santos Store)
+   Azul principal: #002a71 | Navy escuro: #0d1b3e | Laranja CTA: #f4791f
+   ========================================================== */
+
+body {
+    overflow-x: hidden;
+    margin: 0;
+    font-family: 'Open Sans', sans-serif;
+}
+
+/* ==================== HEADER ==================== */
+
+.site-header {
+    width: 100%;
+    display: block;
+}
+
+.header-container {
+    max-width: 1306px;
+    margin: auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.header-main {
+    background-color: #002a71;
+    padding: 12px 0;
+}
+
+.header-logo img {
+    display: block;
+    max-height: 110px;
+}
+
+.header-search {
+    flex: 1;
+    display: flex;
+    max-width: 500px;
+}
+
+.header-search input {
+    flex: 1;
+    border: 0;
+    padding: 10px 14px;
+    font-size: 0.9rem;
+    font-family: 'Open Sans', sans-serif;
+    border-radius: 3px 0 0 3px;
+    outline: none;
+}
+
+.header-search button {
+    background-color: #f4791f;
+    border: 0;
+    padding: 0 16px;
+    cursor: pointer;
+    border-radius: 0 3px 3px 0;
+    display: flex;
+    align-items: center;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-left: auto;
+}
+
+.header-action {
+    color: #FFF;
+    text-decoration: none;
+    font-size: 0.85rem;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.header-action--underline {
+    text-decoration: underline;
+}
+
+.header-nav {
+    background-color: #0d1b3e;
+    padding: 8px 0;
+}
+
+.header-cep {
+    color: #FFF;
+    font-size: 0.72rem;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+.header-menu {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    flex-wrap: wrap;
+}
+
+.header-menu a {
+    color: #FFF;
+    text-decoration: none;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.header-menu a:hover {
+    text-decoration: underline;
+}
+
+.header-cart {
+    color: #FFF;
+    text-decoration: none;
+    font-size: 0.75rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-left: auto;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    padding: 5px 12px;
+    white-space: nowrap;
+}
+
+/* Barra promocional */
+.promo-bar {
+    background-color: #001c54;
+    color: #FFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    padding: 10px 20px;
+}
+
+.promo-bar p {
+    margin: 0;
+    font-size: 1.25rem;
+    font-weight: 300;
+}
+
+.promo-bar p strong {
+    font-weight: 800;
+}
+
+.promo-bar__btn {
+    color: #002a71;
+    background: #FFF;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 0.85rem;
+    padding: 5px 25px;
+    letter-spacing: 0.5px;
+}
+
+.promo-bar__btn:hover {
+    background: #f4791f;
+    color: #FFF;
+}
+
+/* ==================== RESET DA LP ==================== */
+
+main#landPrincipal div,
+main#landPrincipal span,
+main#landPrincipal iframe,
+main#landPrincipal h1,
+main#landPrincipal h2,
+main#landPrincipal h3,
+main#landPrincipal h4,
+main#landPrincipal h5,
+main#landPrincipal h6,
+main#landPrincipal p,
+main#landPrincipal a,
+main#landPrincipal img,
+main#landPrincipal strong,
+main#landPrincipal em,
+main#landPrincipal dl,
+main#landPrincipal dt,
+main#landPrincipal dd,
+main#landPrincipal ol,
+main#landPrincipal ul,
+main#landPrincipal li,
+main#landPrincipal section {
+    border: 0;
+    font-size: 100%;
+    vertical-align: baseline;
+}
+
+main#landPrincipal section {
+    display: block;
+}
+
+main#landPrincipal table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+main#landPrincipal a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* ==================== GERAIS DA LP ==================== */
+
+main#landPrincipal {
+    width: 100%;
+    position: relative;
+    display: block;
+    font-size: 16px;
+    background: #FFF;
+    font-family: 'Open Sans', sans-serif;
+}
+
+main#landPrincipal .container-dois {
+    background: #FFF;
+}
+
+main#landPrincipal .container {
+    max-width: 1306px;
+    margin: auto;
+    padding: 0px 20px;
+    box-sizing: border-box;
+}
+
+main#landPrincipal img {
+    display: block;
+    max-width: 100%;
+}
+
+/* ==================== CABEÇALHO / HERO ==================== */
+
+main#landPrincipal .cabecalho {
+    width: 100%;
+    display: block;
+    position: relative;
+    padding-top: 40px;
+    padding-bottom: 0;
+    background: radial-gradient(circle at 30% 40%, #0a3a8c 0%, #002a71 55%, #001c54 100%);
+    background-color: #002a71;
+}
+
+main#landPrincipal .cabecalho .box--cabecalho {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    gap: 4rem;
+}
+
+main#landPrincipal .cabecalho .box--cabecalho .box--dir {
+    flex: 0 1 480px;
+    display: flex;
+    align-items: flex-end;
+    align-self: flex-end;
+}
+
+main#landPrincipal .cabecalho .box--cabecalho .box--dir img {
+    width: 100%;
+    object-fit: contain;
+    display: block;
+    margin-bottom: 0;
+}
+
+main#landPrincipal .cabecalho .box--cabecalho h1 {
+    color: #FFF;
+    font-family: 'Gotham', 'Gotham Bold', 'Open Sans', sans-serif;
+    margin-top: 0;
+    margin-bottom: 1rem;
+    font-size: 3rem;
+    font-weight: 800;
+    line-height: 1.05;
+}
+
+main#landPrincipal .cabecalho .box--cabecalho p {
+    color: #FFF;
+    margin-bottom: 1rem;
+    margin-top: 1rem;
+    font-size: 1rem;
+    font-weight: 300;
+    display: block;
+}
+
+main#landPrincipal .cabecalho .box--cabecalho p span {
+    color: #FFF;
+    font-weight: 800;
+}
+
+main#landPrincipal .cabecalho .box--cabecalho p strong {
+    font-weight: 800;
+}
+
+main#landPrincipal .cabecalho .box--cabecalho .box--esq {
+    max-width: 460px;
+}
+
+main#landPrincipal .cabecalho .desconto {
+    margin-bottom: 1.5rem;
+}
+
+main#landPrincipal .cabecalho .box--cabecalho h2 {
+    color: #FFF;
+    font-size: 1.5rem;
+    margin-top: 0;
+    margin-bottom: 0rem;
+    padding: 0;
+    line-height: 1;
+    font-weight: 300;
+    text-transform: uppercase;
+}
+
+main#landPrincipal .cabecalho .box--cabecalho h2 strong {
+    font-weight: 800;
+}
+
+/* Botão laranja do hero */
+main#landPrincipal .cabecalho .box--cabecalho a.bt-inscreva {
+    color: #FFF;
+    font-weight: 800;
+    background-color: #f4791f;
+    padding: 10px 25px;
+    text-transform: uppercase;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    line-height: 1;
+    display: inline-block;
+    text-align: center;
+    font-size: 0.9rem;
+    border-radius: 2px;
+}
+
+main#landPrincipal .cabecalho .box--cabecalho a.bt-inscreva:hover {
+    background-color: #FFF;
+    color: #002a71;
+}
+
+/* ==================== FUNCIONAMENTO (ITENS) ==================== */
+
+main#landPrincipal .box--funcionamento {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin-top: 2rem;
+}
+
+main#landPrincipal .box--funcionamento h4 {
+    color: #000000;
+    text-align: center;
+    font-size: 1.6rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+}
+
+main#landPrincipal .box--funcionamento p {
+    color: #333333;
+    text-align: center;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+main#landPrincipal .box--funcionamento p em {
+    font-style: italic;
+    font-weight: 600;
+    color: #000;
+}
+
+main#landPrincipal .box--funcionamento .box--funcionamento__branco {
+    display: block;
+    width: 100%;
+    margin-bottom: 1rem;
+}
+
+main#landPrincipal .box--funcionamento .box--funcionamento__itens {
+    display: flex;
+    gap: 1rem;
+    width: 100%;
+    justify-content: space-around;
+    margin-top: 1.5rem;
+}
+
+main#landPrincipal .box--funcionamento .box--funcionamento__itens div {
+    max-width: 200px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+main#landPrincipal .box--funcionamento .box--funcionamento__itens img {
+    height: 90px;
+    object-fit: contain;
+}
+
+/* Ícones item1-8 recoloridos via CSS mask (azul Cruzeiro #002a71), sem reexportar PNG */
+main#landPrincipal .box--funcionamento .box--funcionamento__itens .icon-item {
+    height: 90px;
+    width: 90px;
+    -webkit-mask-size: contain;
+    mask-size: contain;
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    mask-position: center;
+    background-color: #002a71;
+    display: inline-block;
+}
+
+main#landPrincipal .box--funcionamento .box--funcionamento__itens p {
+    text-align: center;
+    color: #000000;
+    font-weight: 800;
+    font-size: 0.95rem;
+    margin-top: 12px;
+    margin-bottom: 0px;
+}
+
+/* ==================== BOX ENTENDER (CPF/CNPJ) ==================== */
+
+main#landPrincipal .box--entender {
+    width: 100%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    max-width: 830px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 50px 0;
+}
+
+main#landPrincipal .box--entender .box--entender__header {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
+
+main#landPrincipal .box--entender .box--entender__header h4 {
+    color: #002a71;
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+}
+
+main#landPrincipal .box--entender .box--entender__center {
+    margin-top: 2rem;
+}
+
+main#landPrincipal .box--entender .box--entender__header .col--esq {
+    flex: 0 0 300px;
+}
+
+main#landPrincipal .box--entender h3 {
+    font-weight: 800;
+    color: #002a71;
+    font-size: 2.5rem;
+    line-height: 1;
+    margin-bottom: 0rem;
+    margin-top: 0;
+    font-family: 'Gotham', 'Gotham Bold', 'Open Sans', sans-serif;
+}
+
+main#landPrincipal .container .logo-cruzeiro {
+    font-family: 'Gotham', 'Gotham Bold', 'Open Sans', sans-serif;
+    font-weight: 800;
+    font-size: 40px;
+    color: #002a71;
+    line-height: 1;
+}
+
+main#landPrincipal .box--entender span {
+    color: #161718;
+    font-weight: 400;
+    font-size: 2rem;
+}
+
+main#landPrincipal .box--entender p {
+    font-weight: 500;
+    color: #161718;
+    font-size: 1rem;
+    margin-top: 0rem;
+    margin-bottom: 1rem;
+}
+
+main#landPrincipal .gray {
+    background-color: #efefef;
+}
+
+/* ==================== PAGAMENTO (NAVY) ==================== */
+
+main#landPrincipal .bg-navy {
+    background-color: #0d1b3e;
+    color: #FFF;
+}
+
+main#landPrincipal .bg-navy h4,
+main#landPrincipal .bg-navy .box--entender__header h4 {
+    color: #FFF;
+    text-align: center;
+    font-size: 2.6rem;
+    margin-bottom: 2rem;
+    font-weight: 800;
+}
+
+main#landPrincipal .bg-navy p {
+    color: #FFF;
+    text-align: center;
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+main#landPrincipal .bg-navy p strong {
+    font-weight: 800;
+}
+
+main#landPrincipal .bg-navy .box--entender__header {
+    display: block;
+}
+
+/* ==================== RAKUTEN ==================== */
+
+main#landPrincipal section.box--rakuten {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    background-color: #FFFFFF;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+}
+
+main#landPrincipal section.box--rakuten .box--entender__footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-end;
+    margin: 0;
+}
+
+main#landPrincipal section.box--rakuten .box--entender__footer p {
+    color: #333;
+    font-weight: 300;
+    font-size: 1rem;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    text-align: left;
+}
+
+main#landPrincipal section.box--rakuten .box--entender__footer p strong {
+    color: #000;
+    font-weight: 800;
+}
+
+main#landPrincipal section.box--rakuten .logo--rakuten {
+    margin-top: 0rem;
+    padding-top: 0;
+    width: auto;
+    box-sizing: border-box;
+    max-width: 170px;
+}
+
+main#landPrincipal section.box--rakuten .logo--rakuten img {
+    margin: auto;
+}
+
+/* ==================== BOTÃO CTA ==================== */
+
+main#landPrincipal .bt-3d {
+    color: #FFFFFF;
+    font-weight: 800;
+    background-color: #f4791f;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    text-align: center;
+    padding: 8px 25px;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+    margin-left: auto;
+    margin-right: auto;
+    display: inline-block;
+    box-sizing: border-box;
+    border-radius: 2px;
+}
+
+main#landPrincipal .bt-3d:hover {
+    color: #ffffff;
+    background: #002a71;
+}
+
+/* ==================== FAQ ==================== */
+
+main#landPrincipal section.faq {
+    width: 100%;
+    position: relative;
+    background: #efefef;
+    padding-top: 10px;
+    padding-bottom: 30px;
+    display: block;
+}
+
+main#landPrincipal .perguntas-frequentes {
+    margin: 0 auto;
+}
+
+main#landPrincipal dl.lista_definicao {
+    padding: 0px 20px;
+    box-sizing: border-box;
+}
+
+main#landPrincipal .lista_definicao dt a {
+    display: flex;
+    align-items: center;
+    padding: 20px 45px 20px 0px;
+    background-color: transparent;
+    position: relative;
+    max-width: 767px;
+    margin: auto;
+    border-bottom: 1px solid #cfcfcf;
+    box-sizing: border-box;
+}
+
+main#landPrincipal .lista_definicao dt a h2 {
+    font-size: 1.05em;
+    font-weight: 700;
+    color: #555555;
+    margin: 0;
+    padding: 0;
+}
+
+main#landPrincipal .lista_definicao dt a.setinha {
+    background-color: #eeeeee;
+    border-bottom: 1px solid #cfcfcf;
+}
+
+main#landPrincipal .lista_definicao dt a.setinha h2 {
+    color: #002a71;
+}
+
+main#landPrincipal section.faq .perguntas-frequentes .lista_definicao dt.clicado {
+    background: #eeeeee;
+}
+
+main#landPrincipal .lista_definicao dt:last-of-type {
+    border-bottom: 0;
+}
+
+main#landPrincipal .lista_definicao dd {
+    display: none;
+    padding: 20px;
+    margin: 0;
+    background-color: #eeeeee;
+}
+
+main#landPrincipal section.faq .perguntas-frequentes .lista_definicao dt {
+    position: relative;
+    background: #efefef;
+}
+
+main#landPrincipal .lista_definicao dd p {
+    color: #333333;
+    font-weight: 400;
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+    margin-top: 0px;
+}
+
+main#landPrincipal .lista_definicao dd p a {
+    color: #002a71;
+    font-weight: 700;
+}
+
+main#landPrincipal .lista_definicao dd p a:hover {
+    text-decoration: underline;
+}
+
+/* Setinha baixo */
+main#landPrincipal section.faq .perguntas-frequentes .lista_definicao dt a:before {
+    content: '';
+    background: url(https://static.netshoes.com.br/bnn/l_netshoes/2023-01-26/6238_seta-baixo.png) no-repeat center;
+    width: 40px;
+    height: 17px;
+    position: absolute;
+    right: 0px;
+    bottom: 22px;
+}
+
+/* Setinha cima */
+main#landPrincipal section.faq .perguntas-frequentes .lista_definicao dt a.setinha:before {
+    content: '';
+    background: url(https://static.netshoes.com.br/bnn/l_netshoes/2023-01-26/5803_seta-cima.png) no-repeat center;
+    width: 40px;
+    height: 17px;
+    position: absolute;
+    right: 0px;
+    bottom: 15px;
+}
+
+main#landPrincipal .container-faq {
+    max-width: 767px;
+    margin: auto;
+    padding: 0px 0px;
+    box-sizing: border-box;
+}
+
+main#landPrincipal .container-faq h3 {
+    margin: 0;
+    padding-top: 1.5rem;
+    font-weight: 800;
+    font-size: 2rem;
+    color: #002a71;
+}
+
+/* ==================== FOOTER ==================== */
+
+.site-footer {
+    width: 100%;
+    background: #FFF;
+    font-family: 'Open Sans', sans-serif;
+}
+
+.footer-stamps {
+    display: flex;
+    justify-content: center;
+    gap: 6rem;
+    padding: 30px 20px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.footer-stamp {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.footer-stamp__title {
+    margin: 0;
+    color: #002a71;
+    font-weight: 800;
+    font-size: 0.95rem;
+}
+
+.footer-stamp__text {
+    margin: 0;
+    color: #002a71;
+    font-weight: 400;
+    font-size: 0.85rem;
+}
+
+.footer-menus {
+    max-width: 1306px;
+    margin: auto;
+    padding: 35px 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.footer-menu h3 {
+    font-size: 0.9rem;
+    font-weight: 800;
+    color: #000;
+    margin: 0 0 12px 0;
+}
+
+.footer-menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.footer-menu ul li {
+    margin-bottom: 8px;
+    color: #555;
+    font-size: 0.85rem;
+}
+
+.footer-menu ul li a {
+    color: #555;
+    text-decoration: none;
+}
+
+.footer-menu ul li a:hover {
+    text-decoration: underline;
+}
+
+.footer-social {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+.footer-social a {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: #555;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-social a:hover {
+    background: #002a71;
+}
+
+.footer-brands {
+    max-width: 1306px;
+    margin: auto;
+    padding: 25px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    flex-wrap: wrap;
+    border-top: 1px dashed #d5d5d5;
+}
+
+.footer-flags {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.flag {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 46px;
+    height: 28px;
+    border: 1px solid #d5d5d5;
+    border-radius: 3px;
+    font-size: 0.7rem;
+    font-weight: 800;
+    color: #1a1f71;
+    background: #FFF;
+    box-sizing: border-box;
+}
+
+.flag--master {
+    background:
+        radial-gradient(circle at 35% 50%, #eb001b 0 32%, transparent 33%),
+        radial-gradient(circle at 65% 50%, #f79e1b 0 32%, transparent 33%),
+        #FFF;
+}
+
+.flag--amex {
+    background: #1f72cd;
+}
+
+.flag--elo {
+    color: #000;
+}
+
+.flag--pix {
+    background:
+        linear-gradient(45deg, transparent 40%, #32bcad 40% 60%, transparent 60%),
+        #FFF;
+}
+
+.footer-partner {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #555;
+    font-size: 0.85rem;
+}
+
+.footer-partner img {
+    max-height: 30px;
+    display: block;
+}
+
+.footer-powered {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    line-height: 1.1;
+}
+
+.footer-powered span {
+    font-size: 0.65rem;
+    color: #8200FF;
+}
+
+.footer-powered strong {
+    font-size: 1.4rem;
+    color: #8200FF;
+    font-style: italic;
+    letter-spacing: -0.5px;
+}
+
+.footer-copy {
+    border-top: 1px solid #e5e5e5;
+    padding: 18px 20px 25px;
+}
+
+.footer-copy p {
+    max-width: 1306px;
+    margin: auto;
+    color: #777;
+    font-size: 0.68rem;
+    text-align: center;
+    line-height: 1.6;
+}
+
+/* ==================== RESPONSIVO ==================== */
+
+@media screen and (max-width: 1305px) {
+    main#landPrincipal .container {
+        width: 90%;
+        margin: auto;
+        box-sizing: border-box;
+        padding: 0px 15px;
+    }
+}
+
+@media screen and (max-width: 1100px) {
+    .header-menu {
+        display: none;
+    }
+
+    .header-cep {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 930px) {
+
+    main#landPrincipal .container {
+        width: 100%;
+        margin: auto;
+        box-sizing: border-box;
+        padding: 0px 15px;
+    }
+
+    main#landPrincipal .cabecalho .box--cabecalho {
+        flex-direction: column-reverse;
+        gap: 2rem;
+    }
+
+    main#landPrincipal .cabecalho .box--cabecalho .box--esq {
+        max-width: 100%;
+    }
+
+    main#landPrincipal .cabecalho .box--cabecalho .box--dir {
+        flex: 0 1 auto;
+        max-width: 400px;
+        align-self: center;
+    }
+
+    .header-actions .header-action span {
+        display: none;
+    }
+
+    .promo-bar p {
+        font-size: 1rem;
+    }
+}
+
+@media screen and (max-width: 767px) {
+
+    main#landPrincipal .container-faq {
+        padding: 0px 10px;
+    }
+
+    main#landPrincipal .box--funcionamento .box--funcionamento__itens {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    main#landPrincipal .box--entender h3 {
+        font-size: 2rem;
+    }
+
+    main#landPrincipal .box--entender .box--entender__header {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    main#landPrincipal .box--entender .box--entender__header .col--esq {
+        flex: inherit;
+    }
+
+    main#landPrincipal .box--entender .box--entender__header h4 {
+        font-size: 1.2rem;
+    }
+
+    main#landPrincipal dl.lista_definicao {
+        padding: 0 10px;
+    }
+
+    main#landPrincipal section.box--rakuten {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    main#landPrincipal section.box--rakuten .box--entender__footer {
+        align-items: center;
+    }
+
+    main#landPrincipal section.box--rakuten .box--entender__footer p {
+        text-align: center;
+    }
+
+    .footer-stamps {
+        flex-direction: column;
+        gap: 1.5rem;
+        align-items: center;
+    }
+
+    .footer-menus {
+        flex-direction: column;
+    }
+
+    .footer-brands {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .promo-bar {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}
+
+@media screen and (max-width: 570px) {
+    main#landPrincipal .cabecalho .box--cabecalho h1 {
+        font-size: 2.2rem;
+    }
+
+    main#landPrincipal .cabecalho .box--cabecalho h2 {
+        font-size: 1.2rem;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    main#landPrincipal .lista_definicao dd {
+        padding: 20px 0px;
+    }
+
+    main#landPrincipal .lista_definicao dt a {
+        padding: 20px 45px 20px 10px;
+    }
+}
+
+/* Media Queries resoluções tela cheia a partir de 930 pra cima (padrão arquivo mãe) */
+
+@media (min-width: 930px) and (max-width: 1000px) {
+    main#landPrincipal section.container-dois {
+        width: 1000px;
+        position: relative;
+        left: 50%;
+        margin-left: -500px;
+        float: left;
+        clear: both;
+    }
+}
+
+@media (min-width: 1001px) and (max-width: 1050px) {
+    main#landPrincipal section.container-dois {
+        width: 1050px;
+        position: relative;
+        left: 50%;
+        margin-left: -525px;
+        float: left;
+        clear: both;
+    }
+}
+
+@media (min-width: 1051px) and (max-width: 1150px) {
+    main#landPrincipal section.container-dois {
+        width: 1100px;
+        position: relative;
+        left: 50%;
+        margin-left: -550px;
+        float: left;
+        clear: both;
+    }
+}
+
+@media (min-width: 1151px) and (max-width: 1200px) {
+    main#landPrincipal section.container-dois {
+        width: 1200px;
+        position: relative;
+        left: 50%;
+        margin-left: -600px;
+        float: left;
+        clear: both;
+    }
+}
+
+@media (min-width: 1201px) and (max-width: 1250px) {
+    main#landPrincipal section.container-dois {
+        width: 1250px;
+        position: relative;
+        left: 50%;
+        margin-left: -625px;
+        float: left;
+        clear: both;
+    }
+}
+
+@media (min-width: 1251px) and (max-width: 1300px) {
+    main#landPrincipal section.container-dois {
+        width: 1300px;
+        position: relative;
+        left: 50%;
+        margin-left: -650px;
+        float: left;
+        clear: both;
+    }
+}
+
+/* Layout tela inteira a partir de 1300px */
+@media (min-width: 1301px) {
+    main#landPrincipal section.container-dois {
+        width: 100vw;
+        position: relative;
+        left: 50%;
+        margin-left: -50vw;
+        float: left;
+        clear: both;
+    }
+}
