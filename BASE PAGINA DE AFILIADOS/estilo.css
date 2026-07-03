@@ -1,0 +1,1157 @@
+body {
+    overflow-x: hidden;
+}
+
+main#landPrincipal div,
+main#landPrincipal span,
+main#landPrincipal applet,
+main#landPrincipal object,
+main#landPrincipal iframe,
+main#landPrincipal h1,
+main#landPrincipal h2,
+main#landPrincipal h3,
+main#landPrincipal h4,
+main#landPrincipal h5,
+main#landPrincipal h6,
+main#landPrincipal p,
+main#landPrincipal blockquote,
+main#landPrincipal pre,
+main#landPrincipal a,
+main#landPrincipal abbr,
+main#landPrincipal acronym,
+main#landPrincipal address,
+main#landPrincipal big,
+main#landPrincipal cite,
+main#landPrincipal code,
+main#landPrincipal del,
+main#landPrincipal dfn,
+main#landPrincipal em,
+main#landPrincipal img,
+main#landPrincipal ins,
+main#landPrincipal kbd,
+main#landPrincipal q,
+main#landPrincipal s,
+main#landPrincipal samp,
+main#landPrincipal small,
+main#landPrincipal strike,
+main#landPrincipal strong,
+main#landPrincipal sub,
+main#landPrincipal sup,
+main#landPrincipal tt,
+main#landPrincipal var,
+main#landPrincipal b,
+main#landPrincipal u,
+main#landPrincipal i,
+main#landPrincipal center,
+main#landPrincipal dl,
+main#landPrincipal dt,
+main#landPrincipal dd,
+main#landPrincipal ol,
+main#landPrincipal ul,
+main#landPrincipal li,
+main#landPrincipal fieldset,
+main#landPrincipal form,
+main#landPrincipal label,
+main#landPrincipal legend,
+main#landPrincipal table,
+main#landPrincipal caption,
+main#landPrincipal tbody,
+main#landPrincipal tfoot,
+main#landPrincipal thead,
+main#landPrincipal tr,
+main#landPrincipal th,
+main#landPrincipal td,
+main#landPrincipal article,
+main#landPrincipal aside,
+main#landPrincipal canvas,
+main#landPrincipal details,
+main#landPrincipal embed,
+main#landPrincipal figure,
+main#landPrincipal figcaption,
+main#landPrincipal footer,
+main#landPrincipal header,
+main#landPrincipal hgroup,
+main#landPrincipal menu,
+main#landPrincipal nav,
+main#landPrincipal output,
+main#landPrincipal ruby,
+main#landPrincipal section,
+main#landPrincipal summary,
+main#landPrincipal time,
+main#landPrincipal mark,
+main#landPrincipal audio,
+main#landPrincipal video {
+    border: 0;
+    font-size: 100%;
+    vertical-align: baseline;
+
+}
+
+/* HTML5 display-role reset for older browsers */
+main#landPrincipal article,
+main#landPrincipal aside,
+main#landPrincipal details,
+main#landPrincipal figcaption,
+main#landPrincipal figure,
+main#landPrincipal footer,
+main#landPrincipal header,
+main#landPrincipal hgroup,
+main#landPrincipal menu,
+main#landPrincipal nav,
+main#landPrincipal section {
+    display: block;
+}
+
+main#landPrincipal blockquote,
+main#landPrincipal q {
+    quotes: none;
+}
+
+main#landPrincipal blockquote:before,
+main#landPrincipal blockquote:after,
+main#landPrincipal q:before,
+main#landPrincipal q:after {
+    content: '';
+    content: none;
+}
+
+main#landPrincipal table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+main#landPrincipal a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/***************** CLASSES E IDS GERAIS ******************/
+
+main#landPrincipal {
+    width: 100%;
+    position: relative;
+    display: block;
+    font-size: 16px;
+    background: #FFF;
+    font-family: 'Open Sans', sans-serif;
+}
+
+main#landPrincipal .container-dois {
+    background: #FFF;
+}
+
+main#landPrincipal .container {
+    max-width: 1306px;
+    margin: auto;
+    padding: 0px 20px;
+    box-sizing: border-box;
+}
+
+main#landPrincipal img {
+    display: block;
+    max-width: 100%;
+}
+
+main#landPrincipal .cabecalho {
+    width: 100%;
+    display: block;
+    position: relative;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    background: url('./assets/bg.png') top center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-color: #000000;
+
+}
+
+main#landPrincipal .cabecalho .box--cabecalho {
+    display: flex;
+    width: 100%;
+    height: 800px;
+    justify-content: flex-start;
+    align-items: center;
+    box-sizing: border-box;
+    gap: 4rem;
+}
+
+main#landPrincipal .img-mobile {
+    display: none;
+}
+
+main#landPrincipal .cabecalho .box--cabecalho h1 {
+    color: #e5a700;
+    font-family: 'Gotham', 'Gotham Bold', sans-serif;
+    margin-bottom: 0rem;
+    font-size: 3rem;
+    font-weight: 800;
+}
+
+main#landPrincipal .cabecalho .box--cabecalho p {
+    color: #FFF;
+    margin-bottom: 1rem;
+    margin-top: 1rem;
+    font-size: 1rem;
+    font-weight: 300;
+    display: block;
+}
+
+main#landPrincipal .cabecalho .box--cabecalho p span {
+    color: #e5a700;
+    font-weight: 800;
+}
+
+main#landPrincipal .cabecalho .box--cabecalho p strong {
+    font-weight: 800;
+}
+
+main#landPrincipal .cabecalho .box--cabecalho .box--esq {
+    max-width: 420px;
+}
+
+main#landPrincipal .cabecalho .box--cabecalho .box--esq img {
+    margin-bottom: 2rem;
+    max-width: 240px;
+}
+
+main#landPrincipal .cabecalho .box--cabecalho .box--esq .logo-santos {
+    font-family: 'Gotham', 'Gotham Bold', sans-serif;
+    font-weight: 800;
+    font-size: 50px;
+    color: #e5a700;
+    margin-bottom: 1rem;
+    line-height: 1;
+}
+
+main#landPrincipal .container .logo-santos {
+    font-family: 'Gotham', 'Gotham Bold', sans-serif;
+    font-weight: 800;
+    font-size: 40px;
+    color: #e5a700;
+    line-height: 1;
+}
+
+main#landPrincipal .cabecalho .desconto {
+    margin-bottom: 2rem;
+}
+
+main#landPrincipal .cabecalho .box--cabecalho h2 {
+    color: #FFF;
+    font-size: 1.6rem;
+    margin-top: 0;
+    margin-bottom: 0rem;
+    padding: 0;
+    line-height: 1;
+    font-weight: 300;
+    text-transform: uppercase;
+}
+
+main#landPrincipal .cabecalho .box--cabecalho h2 span {
+    color: #e5a700;
+}
+
+main#landPrincipal .comissao {
+    display: flex;
+    max-width: 300px;
+    position: relative;
+    top: -15px;
+}
+
+main#landPrincipal .comissao .comissao--number {
+    color: #e5a700;
+    font-family: 'Fixture CondensedBlack', sans-serif;
+    font-size: 7rem;
+    display: block;
+    width: 100%;
+    font-style: italic;
+    line-height: 1;
+    max-width: 100px;
+}
+
+main#landPrincipal .comissao .comissao--percentage {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+main#landPrincipal .comissao .comissao--percentage .comissao--percentage__symbol {
+    color: #e5a700;
+    font-family: 'Fixture CondensedBlack', sans-serif;
+    font-size: 4rem;
+    display: block;
+    width: 100%;
+    font-style: italic;
+    line-height: 1;
+}
+
+main#landPrincipal .comissao .comissao--percentage .comissao--percentage__txt {
+    font-family: 'Fixture CondensedSemiBold', sans-serif;
+    color: #FFF;
+    font-size: 2rem;
+    margin-top: 0;
+    margin-bottom: 0rem;
+    padding: 0;
+    text-transform: uppercase;
+    font-style: italic;
+    line-height: 1;
+    letter-spacing: 1px;
+}
+
+
+main#landPrincipal .cabecalho .box--cabecalho .percentage {
+    color: #e5a700;
+    font-family: 'Fixture CondensedBlack', sans-serif;
+    font-size: 5rem;
+    display: block;
+    width: 100%;
+    font-style: italic;
+    line-height: 1;
+}
+
+main#landPrincipal .cabecalho .box--cabecalho a {
+    color: #000000;
+    font-weight: 800;
+    background-color: #e5a700;
+    padding: 5px 20px;
+    text-transform: uppercase;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    line-height: 1;
+    display: inline-block;
+    text-align: center;
+}
+
+main#landPrincipal .cabecalho .box--cabecalho a:hover {
+    color: #ffffff;
+}
+
+
+main#landPrincipal .box--funcionamento {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin-top: 2rem;
+}
+
+main#landPrincipal .box--funcionamento h4 {
+    color: #e5a700;
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+main#landPrincipal .box--funcionamento h3 {
+    color: #e5a700;
+    font-size: 3rem;
+    line-height: 1;
+    margin-bottom: 0;
+    margin-top: 0;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+main#landPrincipal .box--funcionamento p {
+    color: #000000;
+    text-align: center;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+
+
+main#landPrincipal .box--funcionamento .box--funcionamento__branco {
+    display: block;
+    width: 100%;
+    margin-bottom: 1rem;
+}
+
+main#landPrincipal .box--funcionamento .box--funcionamento__itens {
+    display: flex;
+    gap: 1rem;
+    width: 100%;
+    justify-content: space-around;
+    margin-top: 1rem;
+}
+
+main#landPrincipal .box--funcionamento .box--funcionamento__itens div {
+    max-width: 200px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+main#landPrincipal .box--funcionamento .box--funcionamento__itens img {
+    height: 100px;
+    object-fit: contain;
+}
+
+main#landPrincipal .box--funcionamento .box--funcionamento__itens p {
+    text-align: center;
+    color: #000000;
+    font-weight: 800;
+    font-size: 1rem;
+    margin-top: 10px;
+    margin-bottom: 0px;
+}
+
+
+main#landPrincipal .box--entender {
+    width: 100%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    max-width: 767px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 50px 0;
+
+}
+
+main#landPrincipal .box--entender .box--entender__header {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
+
+main#landPrincipal .box--entender .box--entender__header h4 {
+    color: #e5a700;
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+}
+
+main#landPrincipal .box--entender .box--entender__center {
+    margin-top: 2rem;
+}
+
+main#landPrincipal .box--entender .box--entender__header .col--esq {
+    flex: 0 0 300px;
+}
+
+main#landPrincipal .box--entender .box--entender__header .col--esq--sec {
+    flex: 0 0 140px;
+    background-image: url(https://static.netshoes.com.br/bnn/l_netshoes/2023-04-04/7146_bg-pagamentopng.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+main#landPrincipal .box--entender h3 {
+    font-weight: 800;
+    color: #e5a700;
+    font-size: 2.5rem;
+    line-height: 1;
+    margin-bottom: 0rem;
+    margin-top: 0;
+
+}
+
+main#landPrincipal .box--entender span {
+    color: #161718;
+    font-weight: 400;
+    font-size: 2rem;
+}
+
+main#landPrincipal .box--entender span strong {
+    font-weight: 800;
+}
+
+main#landPrincipal .box--entender p {
+    font-weight: 500;
+    color: #161718;
+    font-size: 1rem;
+    margin-top: 0rem;
+    margin-bottom: 1rem;
+}
+
+main#landPrincipal .box--entender .space {
+    width: 100%;
+    display: block;
+    height: 70px;
+}
+
+main#landPrincipal .gray {
+    background-color: #efefef;
+}
+
+main#landPrincipal section.box--purple {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    background-color: #e5a700;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+main#landPrincipal section.box--purple .box--entender__footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-end;
+    margin: 0;
+}
+
+main#landPrincipal section.box--purple .box--entender__footer p {
+    color: #000;
+    font-weight: 300;
+    font-size: 1rem;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    text-align: left;
+}
+
+main#landPrincipal section.box--purple .box--entender__footer p strong {
+    color: #000;
+}
+
+main#landPrincipal section.box--purple .logo--rakuten {
+    margin-top: 0rem;
+    padding-top: 0;
+    width: auto;
+    box-sizing: border-box;
+}
+
+main#landPrincipal section.box--purple .logo--rakuten img {
+    margin: auto;
+}
+
+@media screen and (max-width: 768px) {
+    main#landPrincipal section.box--purple {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    main#landPrincipal section.box--purple .box--entender__footer {
+        align-items: center;
+    }
+
+    main#landPrincipal section.box--purple .box--entender__footer p {
+        text-align: center;
+    }
+}
+
+main#landPrincipal section.box--sobre {
+    width: 100%;
+    background-color: #000000;
+    position: relative;
+    display: block;
+    background-image: url(https://static.netshoes.com.br/bnn/l_netshoes/2024-06-26/9934_footer.jpg);
+    background-position: left center;
+    background-repeat: no-repeat;
+
+}
+
+main#landPrincipal section.box--sobre .box--sobre__netshoes {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    width: 100%;
+    min-height: 520px;
+}
+
+main#landPrincipal section.box--sobre .box--sobre__netshoes .sobre-nets {
+    max-width: 500px;
+}
+
+main#landPrincipal section.box--sobre .box--sobre__netshoes .app-nets {
+    max-width: 400px;
+}
+
+main#landPrincipal section.box--sobre .box--sobre__netshoes p {
+    color: #FFF;
+    font-weight: 500;
+    font-size: 1rem;
+}
+
+main#landPrincipal .bt-verde {
+    color: #ffffff;
+    background: #e5a700;
+    font-weight: 800;
+    text-transform: uppercase;
+    font-size: 1rem;
+    text-align: center;
+    padding: 5px 30px;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    margin-left: auto;
+    margin-right: auto;
+    display: inline-block;
+    box-sizing: border-box;
+}
+
+main#landPrincipal .bt-verde:hover {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+main#landPrincipal .bt-3d {
+    color: #000000;
+    font-weight: 800;
+    background-color: #e5a700;
+    text-transform: uppercase;
+    font-size: 1rem;
+    text-align: center;
+    padding: 5px 30px;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    margin-left: auto;
+    margin-right: auto;
+    display: inline-block;
+    box-sizing: border-box;
+}
+
+main#landPrincipal .bt-3d:hover {
+    color: #ffffff;
+    background: #000000;
+}
+
+/*FAQ*/
+main#landPrincipal section.faq {
+    width: 100%;
+    position: relative;
+    background: #efefef;
+    padding-top: 0px;
+    padding-bottom: 20px;
+    display: block;
+}
+
+main#landPrincipal .perguntas-frequentes {
+    margin: 0 auto;
+}
+
+main#landPrincipal dl.lista_definicao {
+    padding: 0px 20px;
+    box-sizing: border-box;
+}
+
+main#landPrincipal .lista_definicao dt a {
+    /*display: block; 
+    padding: 40px 45px 10px 0px; 
+    background-color: transparent;
+    font-family: 'Fixture Bold', sans-serif;
+    text-transform: uppercase;
+    font-size: 1.2em;
+    color: #FFF;
+    
+    position: relative;
+    max-width: 767px;
+    margin: auto;
+    border-bottom: 2px solid #FFF;
+    box-sizing: border-box;*/
+
+    display: flex;
+    align-items: center;
+    padding: 20px 45px 20px 0px;
+    background-color: transparent;
+    position: relative;
+    max-width: 767px;
+    margin: auto;
+    border-bottom: 2px solid #e5a700;
+    box-sizing: border-box;
+}
+
+main#landPrincipal .lista_definicao dt a h2 {
+    font-size: 1.2em;
+    font-weight: 800;
+    color: #e5a700;
+    margin: 0;
+    padding: 0;
+}
+
+main#landPrincipal .lista_definicao dt a.setinha {
+    background-color: #eeeeee;
+    color: #000000;
+    border-bottom: 2px solid #e5a700;
+}
+
+main#landPrincipal .lista_definicao dt a.setinha h2 {
+    color: #e5a700;
+}
+
+
+main#landPrincipal section.faq .perguntas-frequentes .lista_definicao dt.clicado {
+    background: #eeeeee;
+
+}
+
+main#landPrincipal .lista_definicao dt:last-of-type {
+    border-bottom: 0;
+}
+
+main#landPrincipal .lista_definicao dd {
+    display: none;
+    padding: 20px;
+    margin: 0;
+    background-color: #eeeeee;
+}
+
+main#landPrincipal section.faq .perguntas-frequentes .lista_definicao dt {
+    position: relative;
+    background: #efefef;
+}
+
+main#landPrincipal .lista_definicao dd p {
+    color: #000000;
+    font-weight: 500;
+    font-size: 1rem;
+    margin-bottom: 15px;
+    margin-top: 0px;
+}
+
+main#landPrincipal .lista_definicao dd p strong {
+    font-weight: 800;
+    text-decoration: underline;
+    text-transform: uppercase;
+    color: #000000;
+}
+
+main#landPrincipal .lista_definicao dd p u {
+    font-family: 'Fixture Black', sans-serif;
+    text-decoration: underline;
+    text-transform: uppercase;
+    color: #e5a700;
+}
+
+main#landPrincipal .lista_definicao dd p a {
+    color: #161718;
+    /* background-color: #e5a700; */
+}
+
+main#landPrincipal .lista_definicao dd p a:hover {
+    text-decoration: underline;
+}
+
+main#landPrincipal .lista_definicao dd ul {
+    color: #000000;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 1rem;
+}
+
+main#landPrincipal .lista_definicao dd ul li {
+    padding: 0px 0px 5px 0px;
+    margin: 0px 30px;
+    list-style: disc;
+}
+
+main#landPrincipal .lista_definicao dd ul li:last-child {
+    padding-bottom: 20px;
+}
+
+/*Setinha baixo*/
+main#landPrincipal section.faq .perguntas-frequentes .lista_definicao dt a:before {
+    content: '';
+    background: url(https://static.netshoes.com.br/bnn/l_netshoes/2023-01-26/6238_seta-baixo.png);
+    width: 40px;
+    height: 17px;
+    position: absolute;
+    right: 0px;
+    bottom: 20px;
+}
+
+/*Setinha Cima*/
+main#landPrincipal section.faq .perguntas-frequentes .lista_definicao dt a.setinha:before {
+    content: '';
+    background: url(https://static.netshoes.com.br/bnn/l_netshoes/2023-01-26/5803_seta-cima.png);
+    width: 40px;
+    height: 17px;
+    position: absolute;
+    right: 0px;
+    bottom: 15px;
+}
+
+
+
+main#landPrincipal section.faq .perguntas-frequentes dl.lista_definicao dt a .icon {
+    /*width: 25px;
+    height: 25px;
+    float: left;
+    margin-right: 20px;*/
+    min-width: 30px;
+    max-width: 30px;
+    height: 30px;
+    margin-right: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+main#landPrincipal section.faq .perguntas-frequentes dl.lista_definicao dt a .icon svg {
+    fill: #e5a700;
+    width: 100%;
+}
+
+main#landPrincipal section.faq .perguntas-frequentes dl.lista_definicao dt a.setinha .icon svg {
+    fill: #e5a700;
+    width: 100%;
+}
+
+main#landPrincipal .container-faq {
+    max-width: 767px;
+    margin: auto;
+    padding: 0px 0px;
+    box-sizing: border-box;
+}
+
+main#landPrincipal .container-faq h3 {
+    margin: 0;
+    padding-top: 1rem;
+    font-weight: 800;
+    font-size: 2rem;
+    color: #e5a700;
+}
+
+@media screen and (max-width: 1335px) {
+    main#landPrincipal .cabecalho {
+        background-size: contain;
+    }
+
+    main#landPrincipal .cabecalho .box--cabecalho {
+        height: 700px;
+    }
+}
+
+@media screen and (max-width: 1305px) {
+
+    main#landPrincipal .container {
+        width: 90%;
+        margin: auto;
+        box-sizing: border-box;
+        padding: 0px 15px;
+    }
+}
+
+@media screen and (max-width: 1285px) {
+    main#landPrincipal section.box--sobre {
+        background-position: 20%;
+    }
+}
+
+
+
+@media screen and (max-width: 1165px) {
+    main#landPrincipal .cabecalho {
+        background-image: none;
+    }
+
+    main#landPrincipal .cabecalho .box--cabecalho {
+        height: inherit;
+    }
+
+    main#landPrincipal .cabecalho .box--cabecalho h1 {
+        margin-top: 0.5rem;
+    }
+
+    main#landPrincipal .img-mobile {
+        display: block;
+    }
+
+    main#landPrincipal .cabecalho {
+        padding-top: 0;
+        padding-bottom: 0;
+    }
+}
+
+
+@media screen and (max-width: 1065px) {
+    main#landPrincipal section.box--sobre {
+        background-position: 30%;
+    }
+}
+
+@media screen and (max-width: 930px) {
+
+    main#landPrincipal .container {
+        width: 100%;
+        margin: auto;
+        box-sizing: border-box;
+        padding: 0px 15px;
+    }
+
+    main#landPrincipal .cabecalho .box--cabecalho {
+        flex-direction: column;
+    }
+
+    main#landPrincipal .cabecalho .box--cabecalho .box--esq {
+        max-width: 100%;
+    }
+
+    main#landPrincipal .box--dir {
+        display: none;
+    }
+
+    main#landPrincipal section.box--sobre {
+        background-image: none;
+    }
+
+    main#landPrincipal section.box--sobre .box--sobre__netshoes {
+        justify-content: center;
+        min-height: inherit;
+    }
+
+}
+
+@media screen and (max-width: 767px) {
+
+    main#landPrincipal .container {
+        width: 100%;
+        margin: auto;
+        box-sizing: border-box;
+        padding: 0px 15px;
+    }
+
+    main#landPrincipal .container-faq {
+        padding: 0px 10px;
+    }
+
+    main#landPrincipal .box--funcionamento .box--funcionamento__itens {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    main#landPrincipal .box--entender h3 {
+        font-size: 2rem;
+    }
+
+    main#landPrincipal section.box--purple .box--entender__footer {
+        padding: 0 15px;
+    }
+
+
+    main#landPrincipal section.box--sobre .box--sobre__netshoes {
+        flex-direction: column;
+    }
+
+    main#landPrincipal section.box--sobre .box--sobre__netshoes .sobre-nets {
+        max-width: 100%;
+    }
+
+    main#landPrincipal section.box--sobre .box--sobre__netshoes .app-nets {
+        max-width: 300px;
+        margin: 0 auto;
+    }
+
+    main#landPrincipal .cabecalho .box--cabecalho .box--esq {
+        max-width: 100%;
+    }
+
+
+    main#landPrincipal .box--entender .box--entender__header {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    main#landPrincipal .box--entender .box--entender__header h3 {
+        font-size: 2rem;
+    }
+
+    main#landPrincipal .box--entender .box--entender__header .col--esq {
+        flex: inherit;
+    }
+
+    main#landPrincipal section.box--sobre .box--sobre__netshoes p {
+        margin-right: 0;
+    }
+
+    main#landPrincipal section.box--sobre .box--sobre__netshoes h2 {
+        text-align: center;
+        font-size: 2rem;
+        margin-top: 0;
+    }
+
+    main#landPrincipal .box--entender .box--entender__header h4 {
+        font-size: 1.2rem;
+    }
+
+    main#landPrincipal dl.lista_definicao {
+        padding: 0 10px;
+    }
+
+}
+
+@media screen and (max-width: 570px) {
+
+
+    main#landPrincipal .cabecalho .box--cabecalho h2 {
+        font-size: 1.5rem;
+    }
+
+    main#landPrincipal .box--funcionamento h3 {
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    main#landPrincipal .lista_definicao dd {
+        padding: 20px 0px;
+    }
+
+    main#landPrincipal .lista_definicao dt a {
+        padding: 20px 45px 20px 10px;
+    }
+}
+
+@media screen and (max-width: 290px) {
+    main#landPrincipal .bt-3d {
+        padding: 5px 10px;
+        width: 90%;
+        font-size: 0.8rem;
+    }
+
+    main#landPrincipal .bt-verde {
+        padding: 5px 10px;
+        width: 90%;
+        font-size: 0.8rem;
+    }
+
+    main#landPrincipal .comissao .comissao--percentage .comissao--percentage__txt {
+        font-size: 1.5rem;
+    }
+
+    main#landPrincipal .comissao .comissao--number {
+        font-size: 5rem;
+        max-width: 75px;
+        display: flex;
+        align-items: center;
+    }
+
+    main#landPrincipal .comissao .comissao--percentage .comissao--percentage__symbol {
+        font-size: 3rem;
+    }
+
+    main#landPrincipal .comissao {
+        top: 0;
+    }
+
+    main#landPrincipal .lista_definicao dd p a {
+        line-break: anywhere;
+    }
+
+    main#landPrincipal .lista_definicao dt a {
+        font-size: 1rem;
+    }
+}
+
+@media screen and (max-width: 190px) {
+    main#landPrincipal .comissao .comissao--percentage .comissao--percentage__txt {
+        font-size: 1rem;
+    }
+}
+
+/*Media Queries resoluções tela cheia a partir de 930 pra cima*/
+
+@media (min-width: 930px) and (max-width: 1000px) {
+    main#landPrincipal section.container-dois {
+        width: 1000px;
+        position: relative;
+        left: 50%;
+        margin-left: -500px;
+        float: left;
+        clear: both;
+    }
+}
+
+@media (min-width: 1001px) and (max-width: 1050px) {
+    main#landPrincipal section.container-dois {
+        width: 1050px;
+        position: relative;
+        left: 50%;
+        margin-left: -525px;
+        float: left;
+        clear: both;
+    }
+}
+
+@media (min-width: 1051px) and (max-width: 1150px) {
+    main#landPrincipal section.container-dois {
+        width: 1100px;
+        position: relative;
+        left: 50%;
+        margin-left: -550px;
+        float: left;
+        clear: both;
+    }
+}
+
+@media (min-width: 1101px) and (max-width: 1150px) {
+    main#landPrincipal section.container-dois {
+        width: 1150px;
+        position: relative;
+        left: 50%;
+        margin-left: -575px;
+        float: left;
+        clear: both;
+    }
+}
+
+@media (min-width: 1151px) and (max-width: 1200px) {
+    main#landPrincipal section.container-dois {
+        width: 1200px;
+        position: relative;
+        left: 50%;
+        margin-left: -600px;
+        float: left;
+        clear: both;
+    }
+}
+
+@media (min-width: 1201px) and (max-width: 1250px) {
+    main#landPrincipal section.container-dois {
+        width: 1250px;
+        position: relative;
+        left: 50%;
+        margin-left: -625px;
+        float: left;
+        clear: both;
+    }
+}
+
+@media (min-width: 1251px) and (max-width: 1300px) {
+    main#landPrincipal section.container-dois {
+        width: 1300px;
+        position: relative;
+        left: 50%;
+        margin-left: -650px;
+        float: left;
+        clear: both;
+    }
+}
+
+/* Responsavel pelo layout pegar tela inteira a partir de 1300px quando o site coloca um breakpoint */
+@media (min-width: 1301px) {
+    main#landPrincipal section.container-dois {
+        width: 100vw;
+        position: relative;
+        left: 50%;
+        margin-left: -50vw;
+        float: left;
+        clear: both;
+    }
+}
+
+main#landPrincipal .bg-black {
+    background-color: #000;
+    color: #FFF;
+}
+
+main#landPrincipal .bg-black h4,
+main#landPrincipal .bg-black .box--entender__header h4 {
+    color: #FFF;
+    text-align: center;
+    font-size: 3rem;
+    margin-bottom: 2rem;
+}
+
+main#landPrincipal .bg-black p {
+    color: #FFF;
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+main#landPrincipal .bg-black .box--entender__header {
+    display: block;
+}
